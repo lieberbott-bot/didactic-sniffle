@@ -1,2 +1,11 @@
 node_modules/
-data/mission-control.db
+.expo/
+dist/
+web-build/
+*.log
+.DS_Store
+ios/
+android/
+.env
+.env.*.local
+expo-env.d.ts
